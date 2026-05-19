@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Coca-Cola � Scroll Frame Animation</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet" />
+
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+    <nav class="navbar" aria-label="Main navigation">
+        <div class="navbar-container">
+            <a href="#home" class="navbar-logo" aria-label="Scroll to top">
+                <span class="logo-text">COCA-COLA</span>
+                <div class="logo-glow"></div>
+            </a>
+
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="#home" class="nav-link">Home<span class="link-underline"></span></a></li>
+                <li class="nav-item"><a href="#collection" class="nav-link">Collection<span class="link-underline"></span></a></li>
+                <li class="nav-item"><a href="#story" class="nav-link">Story<span class="link-underline"></span></a></li>
+                <li class="nav-item"><a href="#experience" class="nav-link">Experience<span class="link-underline"></span></a></li>
+                <li class="nav-item"><a href="#contact" class="nav-link">Contact<span class="link-underline"></span></a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="theme-toggle action-button" type="button" aria-pressed="false" aria-label="Switch to light mode">
+                    <span class="theme-icon" aria-hidden="true"></span>
+                </button>
+            </div>
+
+            <button class="menu-toggle" aria-label="Toggle menu" aria-expanded="false">
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+            </button>
+        </div>
+
+        <div class="mobile-menu" aria-hidden="true">
+            <div class="mobile-menu-content">
+                <a href="#home" class="mobile-nav-link">Home</a>
+                <a href="#collection" class="mobile-nav-link">Collection</a>
+                <a href="#story" class="mobile-nav-link">Story</a>
+                <a href="#contact" class="mobile-nav-link">Contact</a>
+                <button class="mobile-cta-button theme-toggle" type="button" aria-pressed="false" aria-label="Switch to light mode">
+                    <span class="theme-icon" aria-hidden="true"></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section id="home" class="scroll-scene" aria-label="Coca-Cola Scroll Sequence">
+            <div class="sticky-stage">
+                <div class="frame-shell">
+                    <canvas id="frame-canvas" aria-hidden="true"></canvas>
+                </div>
+                <div class="overlay-stack">
+                    <div class="brand">Coca-Cola</div>
+                    <p class="overlay-tagline">A refresh that unfolds frame by frame.</p>
+                    <div class="info-panel" role="region" aria-label="About Coca-Cola">
+                        <p class="info-blurb">Since <span class="info-em">1886</span> in Atlanta — a global icon in <span class="info-em">200+</span> countries, known for its <span class="info-em">contour bottle</span>, real taste, and unforgettable moments.</p>
+                        <ul class="brand-highlights">
+                            <li>Authentic cola flavor in every bottle and can.</li>
+                            <li>Iconic design, premium collaborations, and collectible releases.</li>
+                            <li>Refreshing communities through events, music, and culture.</li>
+                        </ul>
+                    </div>
+                </div>
+                <!-- removed small scroll hint -->
+            </div>
+            <div class="scroll-track"></div>
+        </section>
+
+        <section class="section content-section collection" id="collection">
+            <div class="section-inner">
+                <p class="section-eyebrow">Collection</p>
+                <h2>Iconic Flavors, Modern Design</h2>
+                <p class="section-copy">Shop the latest Coca-Cola lineup with premium packaging, exclusive releases, and global classics that stand out on every shelf.</p>
+                <div class="cards-grid">
+                    <article class="product-card">
+                        <div class="card-visual">
+                            <img loading="lazy" src="images/4.png" alt="Classic Coca-Cola bottle in iconic packaging" />
+                        </div>
+                        <h3>Classic Coca-Cola</h3>
+                        <p>Timeless taste wrapped in signature red for any celebration.</p>
+                        <button class="card-button action-button" type="button" data-target="#contact">Order Now</button>
+                    </article>
+                    <article class="product-card">
+                        <div class="card-visual">
+                            <img loading="lazy" src="images/5.webp" alt="Coca-Cola Zero Sugar can" />
+                        </div>
+                        <h3>Coca-Cola Zero Sugar</h3>
+                        <p>Full flavor without the sugar, crafted for bold refreshment.</p>
+                        <button class="card-button action-button" type="button" data-target="#contact">Order Now</button>
+                    </article>
+                    <article class="product-card">
+                        <div class="card-visual">
+                            <img loading="lazy" src="images/6.webp" alt="Limited edition Coca-Cola collectible package" />
+                        </div>
+                        <h3>Limited Edition</h3>
+                        <p>Collectible bottles and cans designed for style and storytelling.</p>
+                        <button class="card-button action-button" type="button" data-target="#contact">Order Now</button>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section brand-story" id="story">
+            <div class="section-inner story-grid">
+                <div>
+                    <p class="section-eyebrow">Our Story</p>
+                    <h2>A Century of Refreshment and Culture</h2>
+                    <p class="section-copy">From its first glass in Atlanta to global campaigns, Coca-Cola has inspired joy, music, sport, and community with memorable moments and legendary flavor.</p>
+                    <ul class="story-list">
+                        <li><strong>1886</strong> � Dr. John Pemberton creates the first Coca-Cola syrup.</li>
+                        <li><strong>1923</strong> � The contour bottle becomes a symbol of the brand.</li>
+                        <li><strong>1985</strong> � Coca-Cola launches one of the world’s first music partnership campaigns.</li>
+                        <li><strong>2024</strong> � New sustainable packaging and bold creative collaborations launch worldwide.</li>
+                    </ul>
+                </div>
+                <div class="story-highlight">
+                    <h3>Why People Choose Coca-Cola</h3>
+                    <p>We blend craft, culture, and creativity to make every sip a shared experience across generations.</p>
+                    <div class="story-image-card">
+                        <img loading="lazy" src="images/1.jpg" alt="Coca-Cola contour bottle in iconic red packaging" />
+                        <p>Every bottle and can is built to stand out, whether on a store shelf or at the center of a shared celebration.</p>
+                    </div>
+                    <div class="story-features">
+                        <div><strong>Real Taste</strong><span>Balanced sweetness and crisp refreshment.</span></div>
+                        <div><strong>Bold Style</strong><span>Iconic visuals and premium packaging.</span></div>
+                        <div><strong>Global Reach</strong><span>Flavors and campaigns loved around the world.</span></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section insight-sections sustainability" id="sustainability">
+            <div class="section-inner split-layout">
+                <div>
+                    <p class="section-eyebrow">Sustainability</p>
+                    <h2>Building a Better Tomorrow</h2>
+                    <p class="section-copy">We�re committed to making every package recyclable, reducing water use, and using renewable energy to keep our communities refreshed responsibly.</p>
+                    <div class="section-visual">
+                        <img loading="lazy" src="images/2.webp" alt="Recyclable Coca-Cola packaging in responsible initiative" />
+                        <p>Fresh packaging and responsible production help Coca-Cola bring refreshment sustainably.</p>
+                    </div>
+                    <div class="section-pillars">
+                        <div><strong>2030</strong><span>Net Zero ambitions</span></div>
+                        <div><strong>100%</strong><span>Recyclable packaging</span></div>
+                        <div><strong>50%</strong><span>Renewable energy worldwide</span></div>
+                    </div>
+                </div>
+                <div class="feature-grid">
+                    <div class="feature-box"><span>Smart</span><p>Thermal packaging that keeps your drink cooler longer.</p></div>
+                    <div class="feature-box"><span>Clean</span><p>Recycling programs and reusable packaging innovation.</p></div>
+                    <div class="feature-box"><span>Local</span><p>Support for community refreshment and shared impact.</p></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section insight-sections innovation" id="innovation">
+            <div class="section-inner split-layout reverse-layout">
+                <div class="feature-grid">
+                    <div class="feature-box"><span>Fresh</span><p>New flavor experiences that surprise and delight.</p></div>
+                    <div class="feature-box"><span>Connected</span><p>Digital campaigns that celebrate fans around the world.</p></div>
+                    <div class="feature-box"><span>Creative</span><p>Artist collaborations, premium releases, and immersive design.</p></div>
+                </div>
+                <div>
+                    <p class="section-eyebrow">Innovation</p>
+                    <h2>New Ideas for Every Generation</h2>
+                    <p class="section-copy">We combine iconic heritage with modern innovation to deliver fresh products, exciting collaborations, and memorable brand experiences.</p>
+                    <div class="section-visual">
+                        <img loading="lazy" src="images/3.webp" alt="New Coca-Cola can design showcasing innovation and premium style" />
+                        <p>Design-led launches keep the brand fresh with bold cans, collectible bottles, and creative packaging.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section experience" id="experience">
+            <div class="section-inner">
+                <p class="section-eyebrow">Experience</p>
+                <h2>Feel the Real Magic</h2>
+                <p class="section-copy">From music festivals to collectible merchandise, our experiences turn ordinary days into celebrations full of energy and style.</p>
+                <div class="cards-grid small-grid">
+                    <article class="experience-card">
+                        <div class="card-visual">
+                            <img loading="lazy" src="images/1.jpg" alt="Coca-Cola live brand event" />
+                        </div>
+                        <h3>Coca-Cola Live</h3>
+                        <p>Exclusive event experiences and global musical moments that bring fans together.</p>
+                        <button class="card-button action-button" type="button" data-target="#contact">Learn More</button>
+                    </article>
+                    <article class="experience-card">
+                        <div class="card-visual">
+                            <img loading="lazy" src="images/2.webp" alt="Collector edition Coca-Cola set" />
+                        </div>
+                        <h3>Collector Editions</h3>
+                        <p>Limited drops that combine art, sport, and style for fans and collectors.</p>
+                        <button class="card-button action-button" type="button" data-target="#contact">Learn More</button>
+                    </article>
+                    <article class="experience-card">
+                        <div class="card-visual">
+                            <img loading="lazy" src="images/3.jpg" alt="Coca-Cola with food pairing" />
+                        </div>
+                        <h3>Flavor Stories</h3>
+                        <p>Recipe ideas, pairings, and moments built around Coca-Cola.</p>
+                        <button class="card-button action-button" type="button" data-target="#contact">Learn More</button>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section contact" id="contact">
+            <div class="section-inner contact-panel">
+                <div>
+                    <p class="section-eyebrow">Contact</p>
+                    <h2>Connect With Coca-Cola</h2>
+                    <p class="section-copy">Questions, collaborations, or media inquiries � we�re always here to help. Reach out and our team will be in touch.</p>
+                </div>
+                <form class="contact-form" action="#" method="post">
+                    <label><span>Name</span><input type="text" name="name" placeholder="Your name" required></label>
+                    <label><span>Email</span><input type="email" name="email" placeholder="Your email" required></label>
+                    <label><span>Message</span><textarea name="message" rows="4" placeholder="Write a message" required></textarea></label>
+                    <button type="submit" class="form-button action-button">Send Message</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <div class="footer-branding">
+                <p class="footer-eyebrow">Coca-Cola</p>
+                <h3>Refresh the world, inspire moments.</h3>
+                <p>From iconic taste to bold design, Coca-Cola brings energy, culture, and joy to every generation.</p>
+            </div>
+            <div class="footer-links">
+                <div>
+                    <strong>Explore</strong>
+                    <a href="#home">Home</a>
+                    <a href="#collection">Collection</a>
+                    <a href="#story">Story</a>
+                </div>
+                <div>
+                    <strong>Discover</strong>
+                    <a href="#sustainability">Sustainability</a>
+                    <a href="#innovation">Innovation</a>
+                    <a href="#experience">Experience</a>
+                </div>
+            </div>
+            <div class="footer-contact">
+                <strong>Stay connected</strong>
+                <div class="footer-social">
+                    <a href="#">Instagram</a>
+                    <a href="#">Twitter</a>
+                    <a href="#">Facebook</a>
+                </div>
+                <p class="footer-small">Questions, partnerships, or press inquiries? Reach out for the latest drops and stories.</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Coca-Cola. All rights reserved.</p>
+            <p>Crafted for refreshment, culture, and unforgettable moments.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>
